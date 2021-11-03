@@ -32,6 +32,7 @@
 ### For MacOS-Users:
 
 -> Normally, the game should work here, too but I don't know how the installation process for Java works there.
+
 <br></br>
 
 ***
