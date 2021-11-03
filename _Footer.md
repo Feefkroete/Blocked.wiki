@@ -1,1 +1,0 @@
-[Nice-To-Know's :arrow_right:](https://github.com/Feefkroete/Blocked/wiki/NTKS(DE))
