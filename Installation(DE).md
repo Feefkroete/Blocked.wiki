@@ -36,4 +36,4 @@
 <br></br>
 
 ***
-[Nice-To-Know's :arrow_right:](https://github.com/Feefkroete/Blocked/wiki/NTKS(DE))
+[Nice-To-Know's :arrow_right:](https://github.com/Feefkroete/Blocked/wiki/Nice-To-Know's(DE))
