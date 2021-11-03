@@ -1,5 +1,5 @@
 <details>
-  <summary>DE</summary>
+  <summary>:de: DE</summary>
   <ul>
     <!-- Menu Technikzeug -->
     <details>
@@ -24,7 +24,7 @@
 </details>
 
 <details>
-<summary>EN</summary>
+<summary>:uk: EN</summary>
 <ul>
 <a href="https://github.com/Feefkroete/Blocked/wiki/Installation(EN)">Installation</a>
 <br>
