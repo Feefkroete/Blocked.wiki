@@ -1,0 +1,31 @@
+
+#### ACHTUNG: Für Blocked wird Java mit der Version 15+ benötigt!
+* Am besten hierfür die richtige Version auf https://www.azul.com/downloads/?package=jdk herunterladen und installieren!
+
+    - NUR FÜR LINUX-NUTZER:
+    - Da bei den meisten Distros Java bereits vorinstalliert ist, muss nach der Installation der neuen Javaversion noch die Standard-Javaversion gewählt werden:
+    ```
+    sudo update-alternatives --config java
+    java --version
+    ```
+    - Beim Ersten die zulu-Version wählen
+    - Beim Zweiten kontrollieren, ob nun die richtige Version ausgewählt ist
+
+    ----
+
+    - NUR FÜR WINDOWS-NUTZER:
+    - Auf der website den msi-installer für die **x86 64-bit** Version herunterladen.
+    - Auf der 2. Seite des installers auf das Kästchen links neben Azul Zulu JDK[...] klicken und anschließend die untere Option wählen
+![Click](https://cdn.discordapp.com/attachments/851116039223509062/874948214598545449/unknown.png)
+    - Danach die Installation abschließen und die neue Java-Version sollte installiert sein.
+   
+   ----
+   
+   - Falls hier irgendwer Mac-Nutzer ist:
+   - Sorry, aber ich habe keine Ahnung, wie das da ist mit der Installation ¯\\_(ツ)_/¯
+    
+----
+
+* Blocked.jar aus den Releases herunterladen und in einen beliebigen Ordner verschieben (z.B. in einen eigenen Ordner auf dem Desktop)
+![Release](https://cdn.discordapp.com/attachments/851116039223509062/874771196376403988/Screenshot_20210810_233340.png)
+* -> Beim ersten Start wird ein seperater Weltenordner neben der jar-Datei erstellt!
