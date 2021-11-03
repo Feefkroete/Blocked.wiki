@@ -1,0 +1,13 @@
+* w / Arrow up = move upwards / jump
+* s / Arrow down = move downwards
+* a / Arrow left = move left
+* d / Arrow right = move right
+* f = Flight mode
+* h = Show hitboxes
+* p = Save game
+* esc = Save Game and back to main menu
+* F3 = Show FPS and TPS
+* mouse wheel = Select Blocks
+* left mouse button = Place selected block
+* right mouse button = Remove selected block
+* middle mouse button = Switch to selected block
