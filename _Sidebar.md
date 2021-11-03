@@ -1,3 +1,4 @@
+<a href="https://github.com/Feefkroete/Blocked/wiki/home">:house:  Home</a>
 <!-- Menu DE -->
 <details>
   <summary>:de: DE</summary>
