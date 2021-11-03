@@ -2,7 +2,7 @@
 
 Here, you'll find everything concerning Blocked. From the installation process to ingame content.
 <br></br>
-Hier findest du alles, was mit Blocked zusammenhängt. Von der Installation bis zu Spielinhalten.
+Hier findest du alles rund um Blocked. Von der Installation bis zu Spielinhalten.
 <br></br>
 
 P.S.: At the bottom of every wiki page you'll find a link to another page related to the topic.
