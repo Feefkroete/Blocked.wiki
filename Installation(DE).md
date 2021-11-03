@@ -33,5 +33,7 @@
 
 -> Eigentlich sollte das Spiel auch dort problemlos laufen, allerdings weiß ich nicht, wie der das da ist mit der Installation von Java...
 
+<br></br>
 
+***
 [Nice-To-Know's :arrow_right:](https://github.com/Feefkroete/Blocked/wiki/NTKS(DE))
