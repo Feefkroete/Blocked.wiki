@@ -24,6 +24,7 @@
 
 * Auf der website den msi-installer für die **x86 64-bit** Version herunterladen.
 * Auf der 2. Seite des installers auf das Kästchen links neben Azul Zulu JDK[...] klicken und anschließend die untere Option wählen
+<br></br>
 ![Click](https://cdn.discordapp.com/attachments/851116039223509062/874948214598545449/unknown.png)
 * Danach die Installation abschließen und die neue Java-Version sollte installiert sein.
 
