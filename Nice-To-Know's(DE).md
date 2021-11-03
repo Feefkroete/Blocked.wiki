@@ -5,4 +5,7 @@
 ```
 java -jar Blocked.jar
 ```
+<br>
+
 -----
+[Controls :arrow_right:](https://github.com/Feefkroete/Blocked/wiki/Controls(DE))
