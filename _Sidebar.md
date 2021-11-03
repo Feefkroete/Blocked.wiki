@@ -1,3 +1,4 @@
+<!-- Menu DE -->
 <details>
   <summary>:de: DE</summary>
   <ul>
@@ -17,19 +18,34 @@
   <details>
     <summary>Spielinhalte</summary>
     <ul>
-      Nix zu sehen hier
+      Nich nichts zu sehen hier!
     </ul>
   </details>
   </ul>
 </details>
 
+<!-- Menu EN -->
 <details>
-<summary>:uk: EN</summary>
-<ul>
-<a href="https://github.com/Feefkroete/Blocked/wiki/Installation(EN)">Installation</a>
-<br>
-<a href="https://github.com/Feefkroete/Blocked/wiki/Nice-To-Know's(EN)">Nice-To-Know's</a>
-<br>
-<a href="https://github.com/Feefkroete/Blocked/wiki/Controls(EN)">Controls</a>
-</ul>
+  <summary>:uk: EN</summary>
+  <ul>
+    <!-- Menu technical stuff -->
+    <details>
+      <summary>Installation and Technical stuff</summary>
+      <ul>
+        <a href="https://github.com/Feefkroete/Blocked/wiki/Installation(EN)">Installation</a>
+        <br>
+        <a href="https://github.com/Feefkroete/Blocked/wiki/Nice-To-Know's(EN)">Nice-To-Know's</a>
+        <br>
+        <a href="https://github.com/Feefkroete/Blocked/wiki/Controls(EN)">Controls</a>
+      </ul>
+    </details>
+
+  <!-- Menu Game Content -->
+  <details>
+    <summary>Game Content</summary>
+    <ul>
+      Nothing to see!
+    </ul>
+  </details>
+  </ul>
 </details>
